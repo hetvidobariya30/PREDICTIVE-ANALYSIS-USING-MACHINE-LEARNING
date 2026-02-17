@@ -24,7 +24,6 @@ https://dbc-46a6afab-0aa0.cloud.databricks.com/editor/notebooks/1225166045783260
       Model training
       Model evaluation
       Final results and interpretation
-In conclusion, this project demonstrates practical knowledge of machine learning concepts and the end-to-end predictive modeling process. It highlights the importance of data preprocessing, feature selection, algorithm selection, and evaluation in building accurate and reliable predictive models. This task strengthens understanding of real-world data analysis and enhances skills required for data science and machine learning roles."
 
 
 
