@@ -28,7 +28,3 @@ In conclusion, this project demonstrates practical knowledge of machine learning
 
 
 
-
-Convert it into resume bullet points
-
-Align it specifically with PySpark or Databricks 😊
