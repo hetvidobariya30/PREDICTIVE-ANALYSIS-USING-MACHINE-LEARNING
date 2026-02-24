@@ -1,22 +1,22 @@
 # PREDICTIVE ANALYSIS USING MACHINE LEARNING
 
-*Company Name :- CODTECH IT SOLUTIONS
+Company Name :- CODTECH IT SOLUTIONS
 
-*Name :- DOBARIYA HETVI RAMESHBHAI
+Name :- DOBARIYA HETVI RAMESHBHAI
 
-*Intern ID :- CTIS4315
+Intern ID :- CTIS4315
 
-*Domain Name :- Data Analytics
+Domain Name :- Data Analytics
 
-*Duration :- 4 Weeks
+Duration :- 4 Weeks
 
-*Mentor :- NEELA SANTHOSH
+Mentor :- NEELA SANTHOSH
 
-*OUTPUT :-
+OUTPUT :-
 
 https://dbc-46a6afab-0aa0.cloud.databricks.com/editor/notebooks/1225166045783260?o=7474649941754869
 
-*Discription :-
+Discription :-
 
               "This project focuses on building a Machine Learning model to perform predictive analysis on a given dataset. The main objective of this task is to apply data science techniques to analyze patterns in historical data and predict future outcomes using either regression or classification algorithms.The project begins with understanding the dataset and identifying the target variable that needs to be predicted. The dataset is first imported into the working environment (such as Databricks, Jupyter Notebook, or similar platforms). Initial data exploration is performed to understand the structure of the dataset, including checking column names, data types, and identifying missing or inconsistent values. This step is essential to ensure data quality before building any predictive model.The next phase involves data preprocessing and feature engineering. This includes handling missing values, removing duplicates, encoding categorical variables, scaling numerical features, and transforming data where required. Feature selection is an important part of this stage, where the most relevant variables influencing the target outcome are identified. Techniques such as correlation analysis, statistical tests, or feature importance methods may be used to select significant features. Proper feature selection helps improve model accuracy and reduces overfitting.After preprocessing, the dataset is divided into training and testing sets. The training dataset is used to train the machine learning model, while the testing dataset is used to evaluate its performance on unseen data. Depending on the problem type, suitable algorithms such as Linear Regression, Logistic Regression, Decision Tree, Random Forest, or other classification/regression models are implemented.Model training involves fitting the algorithm to the training data and allowing it to learn patterns and relationships between input features and the target variable. Once trained, the model is tested on the test dataset to generate predictions.The performance of the model is evaluated using appropriate evaluation metrics. For regression problems, metrics such as Mean Absolute Error (MAE), Mean Squared Error (MSE), or R-squared are used. For classification problems, metrics like Accuracy, Precision, Recall, and F1-score are calculated. These evaluation metrics help determine how well the model performs and whether improvements are needed."
 
